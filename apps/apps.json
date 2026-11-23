@@ -293,10 +293,10 @@
       "name": "한글 플러스",
       "letter": "ㅎ",
       "guideAnchor": "hangeul",
-      "version": "0.9.4 (81)",
+      "version": "0.9.4 (82)",
       "requirements": "macOS 13 이상 · Apple Silicon / Intel",
-      "url": "/downloads/HangeulPlus-0.9.4-81-mac.zip",
-      "sha256": "b9de5b637fb5ae1714a06c0e1f009f60128f11f2a6486cd1f65c611474075457"
+      "url": "/downloads/HangeulPlus-0.9.4-82-mac.zip",
+      "sha256": "c0b5f1bf7bd51e33dda2fd5eb70a21b165f36aa22a75b47dc0093a6f5416902c"
     },
     {
       "name": "Pages Plus",
