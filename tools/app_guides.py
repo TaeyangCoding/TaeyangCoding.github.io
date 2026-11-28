@@ -26,12 +26,14 @@ def usage_video(app_name, video):
     if not video:
         return ''
     src = e(video['src'])
+    width, height = video.get('width', 720), video.get('height', 1280)
+    layout = ' class="wide-video"' if width > height else ''
     return f'''<section class="guide-section guide-video" id="video" aria-labelledby="video-title">
     <div><h2 id="video-title">영상으로 보는 사용법</h2>
       <p>{e(video['description'])}</p>
       <p class="video-format">{e(video['duration'])} · 소리 없이 볼 수 있어요.</p>
     </div>
-    <video controls playsinline preload="none" width="720" height="1280" poster="{e(video['poster'])}" aria-label="{app_name} 사용법 영상">
+    <video{layout} controls playsinline preload="none" width="{width}" height="{height}" poster="{e(video['poster'])}" aria-label="{app_name} 사용법 영상">
       <source src="{src}" type="video/mp4">
       <a href="{src}">사용법 영상 파일 열기</a>
     </video>

@@ -48,7 +48,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/hobbygallery.mp4",
+      "poster": "/apps/videos/hobbygallery.jpg",
+      "duration": "16초",
+      "description": "iPhone에서 장식장에 놓인 종이비행기를 찾아 작품 사진과 그날의 메모를 살펴보세요."
+    }
   },
   "lectionary": {
     "headline": "이번 주 예배에서 읽을 말씀을 미리 펼쳐 보세요",
@@ -99,7 +105,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/lectionary.mp4",
+      "poster": "/apps/videos/lectionary.jpg",
+      "duration": "21초",
+      "description": "대림절 제1주의 복음서를 여는 실제 조작을 보고, 본문 읽기와 홈 화면 위젯 추가까지 따라 해 보세요."
+    }
   },
   "scriptureclock": {
     "headline": "시간을 보는 순간, 성경 한 구절을 읽어 보세요",
@@ -150,7 +162,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/scriptureclock.mp4",
+      "poster": "/apps/videos/scriptureclock.jpg",
+      "duration": "24초",
+      "description": "iPhone에서 말씀시계의 보기 방식을 바꿔 보세요. 현재 시각을 본문 속 글자로 읽거나 같은 장절과 시간대별 말씀을 볼 수 있어요."
+    }
   },
   "versecamera": {
     "headline": "오늘 찍은 사진과 마음에 남은 말씀을 한 장의 엽서로",
@@ -194,7 +212,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/versecamera.mp4",
+      "poster": "/apps/videos/versecamera.jpg",
+      "duration": "17초",
+      "description": "Android에서 사진으로 엽서를 시작하는 위치와 iPhone에서 완성한 사진 엽서를 확인하고 저장하는 모습을 보여 드려요."
+    }
   },
   "calculator": {
     "headline": "계산한 내역부터 개인 자료까지 한곳에",
@@ -245,7 +269,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/calculator.mp4",
+      "poster": "/apps/videos/calculator.jpg",
+      "duration": "18초",
+      "description": "iPhone의 나의 계산기에서 보관함을 열고, 앨범에 자료를 모아 파일을 다시 찾는 방법이에요."
+    }
   },
   "classpass-wallet": {
     "headline": "이번 주 수업과 남은 이용 횟수를 한눈에",
@@ -346,7 +376,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/dmoney.mp4",
+      "poster": "/apps/videos/dmoney.jpg",
+      "duration": "24초",
+      "description": "D머니에서 가상 시내 주행을 시작하고 요금이 바뀌는 모습을 살펴봐요. 체험이 끝나면 모의 정산 영수증을 이미지로 저장할 수 있어요."
+    }
   },
   "lending-records": {
     "headline": "무엇을 빌려줬고 언제 돌려받기로 했는지 기록하세요",
@@ -451,7 +487,13 @@
         "width": 1280,
         "height": 1275
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/everyconvert.mp4",
+      "poster": "/apps/videos/everyconvert.jpg",
+      "duration": "22초",
+      "description": "TXT 문서의 본문을 새 페이지에 배치해 PDF로 만들고 원하는 위치에 저장해 보세요."
+    }
   },
   "modupdf": {
     "headline": "공유하기 전에 PDF를 열어 보고 필요한 쪽만 정리하세요",
@@ -495,7 +537,15 @@
         "width": 1400,
         "height": 875
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/modupdf.mp4",
+      "poster": "/apps/videos/modupdf.jpg",
+      "duration": "19초",
+      "description": "공개 준비 중인 Mac 앱의 예시 화면으로 PDF에서 필요 없는 쪽을 골라 새 파일로 저장하는 방법을 소개합니다.",
+      "width": 1280,
+      "height": 900
+    }
   },
   "everypreview": {
     "headline": "메신저나 메일로 받은 파일을 한곳에서 열어 보세요",
@@ -539,7 +589,13 @@
         "width": 1280,
         "height": 691
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/everypreview.mp4",
+      "poster": "/apps/videos/everypreview.jpg",
+      "duration": "17초",
+      "description": "한글 HWPX 문서를 열어 페이지 속 표를 읽고, 나중에 파일 이름으로 다시 찾아보세요."
+    }
   },
   "our-home-sunlight": {
     "headline": "집을 보러 간 날, 창 방향과 계절별 햇빛을 기록하세요",
@@ -587,7 +643,13 @@
         "width": 692,
         "height": 1080
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/our-home-sunlight.mp4",
+      "poster": "/apps/videos/our-home-sunlight.jpg",
+      "duration": "18초",
+      "description": "홈의 예시 집 기록을 열어 여름과 겨울의 햇빛 예상 시간대를 비교해 보세요."
+    }
   },
   "hangeul-plus": {
     "headline": "한글로 쓰는 예배 문서에 성경구절을 넣으세요",
@@ -638,7 +700,15 @@
         "width": 1600,
         "height": 1285
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/hangeul-plus.mp4",
+      "poster": "/apps/videos/hangeul-plus.jpg",
+      "duration": "27초",
+      "description": "한글 플러스에서 개역한글 요한복음을 찾아 Mac용 한글 문서에 넣어요. 기본판에서 성경 자료를 쓰려면 사용 권한이 있는 플러스팩 1.1이 필요해요.",
+      "width": 1280,
+      "height": 900
+    }
   },
   "pages-plus": {
     "headline": "Pages로 쓰는 예배 문서에 성경구절을 넣으세요",
@@ -689,6 +759,14 @@
         "width": 1600,
         "height": 1285
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/pages-plus.mp4",
+      "poster": "/apps/videos/pages-plus.jpg",
+      "duration": "27초",
+      "description": "Pages Plus에서 개역한글 요한복음을 찾아 Apple Pages 문서에 넣어요. 기본판에서 성경 자료를 쓰려면 사용 권한이 있는 플러스팩 1.1이 필요해요.",
+      "width": 1280,
+      "height": 900
+    }
   }
 }

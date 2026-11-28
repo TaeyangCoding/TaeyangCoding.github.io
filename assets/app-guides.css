@@ -67,6 +67,7 @@
   border-radius: 16px;
   background: #14271e;
 }
+.guide-video .wide-video { width: 100%; }
 @media (max-width: 720px) {
   .guide-video { grid-template-columns: 1fr; }
   .guide-video video { justify-self: center; }
