@@ -51,3 +51,23 @@
   .shot-link { padding:12px; }
   .guide .tool-letter { flex-shrink:0; }
 }
+
+.guide-video {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: 24px clamp(24px, 5vw, 64px);
+  align-items: start;
+}
+.guide-video h2 { margin-bottom: 12px; }
+.guide-video .video-format { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.guide-video video {
+  display: block;
+  width: min(100%, 315px);
+  height: auto;
+  border-radius: 16px;
+  background: #14271e;
+}
+@media (max-width: 720px) {
+  .guide-video { grid-template-columns: 1fr; }
+  .guide-video video { justify-self: center; }
+}

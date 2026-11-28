@@ -22,6 +22,23 @@ def screenshot(image, featured=False):
 </figure>'''
 
 
+def usage_video(app_name, video):
+    if not video:
+        return ''
+    src = e(video['src'])
+    return f'''<section class="guide-section guide-video" id="video" aria-labelledby="video-title">
+    <div><h2 id="video-title">영상으로 보는 사용법</h2>
+      <p>{e(video['description'])}</p>
+      <p class="video-format">{e(video['duration'])} · 소리 없이 볼 수 있어요.</p>
+    </div>
+    <video controls playsinline preload="none" width="720" height="1280" poster="{e(video['poster'])}" aria-label="{app_name} 사용법 영상">
+      <source src="{src}" type="video/mp4">
+      <a href="{src}">사용법 영상 파일 열기</a>
+    </video>
+  </section>
+  '''
+
+
 def detail_page(app, guide, platforms, actions, resources, header, footer):
     name = e(app['name'])
     slug = e(app['slug'])
@@ -68,7 +85,7 @@ def detail_page(app, guide, platforms, actions, resources, header, footer):
       <div class="guide-gallery">{photos}</div>
     </div>
   </section>
-  <section class="guide-section" aria-labelledby="uses-title">
+  {usage_video(name, guide.get('video'))}<section class="guide-section" aria-labelledby="uses-title">
     <h2 id="uses-title">이럴 때 써 보세요</h2><div class="guide-uses">{uses}</div>
   </section>
   <div class="guide-end"><a class="guide-back" href="{back}">← 앱 목록</a><div class="guide-resources">{resources}</div></div>

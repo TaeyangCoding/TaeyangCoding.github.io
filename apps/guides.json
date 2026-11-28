@@ -289,7 +289,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/classpass-wallet.mp4",
+      "poster": "/apps/videos/classpass-wallet.jpg",
+      "duration": "29초",
+      "description": "센터에서 확인한 잔여 횟수에 예약한 수업을 반영하고, 만료 전까지 몇 번 더 갈 수 있는지 계산해 보세요. 사용법 뒤에 앱 출시 영상이 이어져요."
+    }
   },
   "dmoney": {
     "headline": "거리와 시간에 따라 달라지는 요금을 직접 체험해 보세요",
@@ -391,7 +397,13 @@
         "width": 460,
         "height": 1000
       }
-    ]
+    ],
+    "video": {
+      "src": "/apps/videos/lending-records.mp4",
+      "poster": "/apps/videos/lending-records.jpg",
+      "duration": "28초",
+      "description": "물건이나 돈을 빌려준 내역을 추가하고, 기한이 지난 기록과 차용증 초안을 찾는 방법을 살펴보세요. 마지막에는 반납·상환을 기록하는 방법과 앱 출시 영상이 이어져요."
+    }
   },
   "everyconvert": {
     "headline": "보내거나 제출할 때 필요한 형식으로 바꾸세요",
