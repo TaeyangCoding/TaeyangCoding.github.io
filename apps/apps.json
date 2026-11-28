@@ -5,6 +5,28 @@
   "storeStatusNote": "Store availability is checked on each store entry verifiedAtKST when present, otherwise on the catalog verifiedAtKST. Registered destinations that are not public are not rendered as download buttons.",
   "apps": [
     {
+      "id": "6839487198",
+      "slug": "lectionary",
+      "name": "감리교 성서정과",
+      "category": "믿음과 일상",
+      "description": "교회력에 따라 주일 성서정과와 성경 본문을 읽고, iPhone 홈 화면 위젯에서 말씀을 확인하세요.",
+      "platforms": [
+        "ios"
+      ],
+      "platformLabels": {
+        "ios": "iPhone"
+      },
+      "icon": "/apps/assets/6839487198.png",
+      "anchor": "lectionary-coming-soon",
+      "keywords": "성서일과 출시 예정",
+      "privacy": "/lectionarywidget/privacy.html",
+      "stores": {
+        "apple": {
+          "status": "coming-soon"
+        }
+      }
+    },
+    {
       "id": "6822553016",
       "name": "말씀시계",
       "category": "믿음과 일상",
@@ -31,7 +53,8 @@
           "verificationRegion": "KR"
         }
       },
-      "androidPrivacy": "/android/scriptureclock/privacy.html"
+      "androidPrivacy": "/android/scriptureclock/privacy.html",
+      "slug": "scriptureclock"
     },
     {
       "id": "6822590383",
@@ -60,7 +83,8 @@
           "verificationRegion": "KR"
         }
       },
-      "androidPrivacy": "/android/versecamera/privacy.html"
+      "androidPrivacy": "/android/versecamera/privacy.html",
+      "slug": "versecamera"
     },
     {
       "id": "6824449910",
@@ -90,7 +114,8 @@
         }
       },
       "androidPrivacy": "/android/hobbygallery/privacy.html",
-      "terms": "/hobbygallery/terms.html"
+      "terms": "/hobbygallery/terms.html",
+      "slug": "hobbygallery"
     },
     {
       "id": "6830592545",
@@ -108,6 +133,10 @@
           "url": "https://apps.apple.com/kr/app/id6830592545",
           "status": "public"
         }
+      },
+      "slug": "our-home-sunlight",
+      "platformLabels": {
+        "ios": "iPhone"
       }
     },
     {
@@ -138,7 +167,8 @@
           "verificationRegion": "KR"
         }
       },
-      "androidPrivacy": "/android/everypreview/privacy.html"
+      "androidPrivacy": "/android/everypreview/privacy.html",
+      "slug": "everypreview"
     },
     {
       "id": "6820398832",
@@ -168,7 +198,8 @@
           "build": "3"
         }
       },
-      "androidPrivacy": "/android/everyconvert/privacy.html"
+      "androidPrivacy": "/android/everyconvert/privacy.html",
+      "slug": "everyconvert"
     },
     {
       "id": "6825611962",
@@ -186,7 +217,8 @@
           "url": "https://apps.apple.com/kr/app/id6825611962",
           "status": "not-public"
         }
-      }
+      },
+      "slug": "modupdf"
     },
     {
       "id": "6816571383",
@@ -215,7 +247,8 @@
           "verificationRegion": "KR"
         }
       },
-      "androidPrivacy": "/android/calculator/privacy.html"
+      "androidPrivacy": "/android/calculator/privacy.html",
+      "slug": "calculator"
     },
     {
       "id": "6817610431",
@@ -244,7 +277,8 @@
           "verificationRegion": "KR"
         }
       },
-      "androidPrivacy": "/android/dmoney/privacy.html"
+      "androidPrivacy": "/android/dmoney/privacy.html",
+      "slug": "dmoney"
     },
     {
       "id": "6829821457",
@@ -264,7 +298,8 @@
           "verifiedAtKST": "2026-11-18",
           "verificationRegion": "KR"
         }
-      }
+      },
+      "slug": "lending-records"
     },
     {
       "id": "6830583446",
@@ -284,7 +319,8 @@
           "verifiedAtKST": "2026-11-18",
           "verificationRegion": "KR"
         }
-      }
+      },
+      "slug": "classpass-wallet"
     }
   ],
   "androidVerifiedAtKST": "2026-11-18",
@@ -296,7 +332,8 @@
       "version": "0.9.4 (82)",
       "requirements": "macOS 13 이상 · Apple Silicon / Intel",
       "url": "/downloads/HangeulPlus-0.9.4-82-mac.zip",
-      "sha256": "c0b5f1bf7bd51e33dda2fd5eb70a21b165f36aa22a75b47dc0093a6f5416902c"
+      "sha256": "c0b5f1bf7bd51e33dda2fd5eb70a21b165f36aa22a75b47dc0093a6f5416902c",
+      "slug": "hangeul-plus"
     },
     {
       "name": "Pages Plus",
@@ -305,7 +342,8 @@
       "version": "1.3.0 (15)",
       "requirements": "macOS 14 이상 · Apple Silicon / Intel",
       "url": "/downloads/PagesPlus-1.3.0-15-mac.zip",
-      "sha256": "aff9b8f72f2fd43b16712918cb002fb6820687b2f021432ff56f916024893d20"
+      "sha256": "aff9b8f72f2fd43b16712918cb002fb6820687b2f021432ff56f916024893d20",
+      "slug": "pages-plus"
     }
   ]
 }
