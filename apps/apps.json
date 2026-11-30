@@ -7,7 +7,7 @@
     {
       "id": "6839487198",
       "slug": "lectionary",
-      "name": "감리교 성서정과",
+      "name": "성서일과",
       "category": "믿음과 일상",
       "description": "교회력에 따라 주일 성서정과와 성경 본문을 읽고, iPhone 홈 화면 위젯에서 말씀을 확인하세요.",
       "platforms": [
@@ -18,11 +18,14 @@
       },
       "icon": "/apps/assets/6839487198.png",
       "anchor": "lectionary-coming-soon",
-      "keywords": "성서일과 출시 예정",
+      "keywords": "감리교 성서정과",
       "privacy": "/lectionarywidget/privacy.html",
       "stores": {
         "apple": {
-          "status": "coming-soon"
+          "url": "https://apps.apple.com/kr/app/id6839487198",
+          "status": "public",
+          "verifiedAtKST": "2026-11-30",
+          "verificationRegion": "KR"
         }
       }
     },
