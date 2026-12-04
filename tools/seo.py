@@ -29,6 +29,10 @@ def enhance_site():
         url = ORIGIN + '/' + (relative[:-10] if relative.endswith('index.html') else relative)
         urls.append(url)
         content = path.read_text()
+        if relative == 'index.html':
+            verification = '<meta name="naver-site-verification" content="3bd998e6f2994044fc824d022afb26b6797d7ebf" />'
+            if 'name="naver-site-verification"' not in content:
+                content = content.replace('</head>', verification + '</head>', 1)
         if relative in {'index.html', 'apps/index.html'} or relative in guides:
             def alt(match):
                 tag = match.group(0)
