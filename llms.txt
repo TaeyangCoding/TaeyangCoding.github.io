@@ -1,0 +1,25 @@
+# 태양코딩
+
+> 일상에 필요한 앱과 Mac 문서 도구를 만드는 개발자 브랜드입니다. 공식 다운로드, 실제 화면, 사용법과 고객지원을 제공합니다.
+
+## 앱 소개와 사용법
+- [성서일과](https://taeyang-code.com/apps/lectionary/): 교회력에 따라 주일 성서정과와 성경 본문을 읽고, iPhone 홈 화면 위젯에서 말씀을 확인하세요.
+- [말씀시계](https://taeyang-code.com/apps/scriptureclock/): 시간 속에서 만나는 오늘의 말씀. 시계와 위젯으로 말씀을 가까이 두세요.
+- [말씀을 담다](https://taeyang-code.com/apps/versecamera/): 사진에 말씀과 묵상을 더해, 간직하고 싶은 한 장의 엽서를 만드세요.
+- [내 취미 전시장](https://taeyang-code.com/apps/hobbygallery/): 직접 만든 작품을 사진과 기록으로 모아 나만의 작은 전시장에 놓아보세요.
+- [우리 집 태양](https://taeyang-code.com/apps/our-home-sunlight/): 우리 집의 햇빛과 창 방향을 살펴보고, 집마다 다른 채광을 기록하세요.
+- [모두보기](https://taeyang-code.com/apps/everypreview/): 문서부터 사진, 영상과 압축파일까지. 필요한 파일을 한곳에서 미리 보세요.
+- [모두변환](https://taeyang-code.com/apps/everyconvert/): 문서·사진·미디어를 필요한 형식으로 변환하고, 결과를 저장하고 공유하세요.
+- [모두의 PDF](https://taeyang-code.com/apps/modupdf/): Mac에서 PDF를 열고 정리하는 도구. 무료로, 광고 없이 이용하세요.
+- [나의 계산기](https://taeyang-code.com/apps/calculator/): 일상의 계산과 계산 기록, 나만의 사진·메모·파일 보관을 함께 관리하세요.
+- [D머니](https://taeyang-code.com/apps/dmoney/): 운행 기록과 요금 계산을 위한 택시 미터기 시뮬레이터입니다.
+- [빌려준 물건](https://taeyang-code.com/apps/lending-records/): 물건과 돈을 빌려준 내역, 돌려받을 날짜와 반납·상환 이력을 기록하세요.
+- [수강권 지갑](https://taeyang-code.com/apps/classpass-wallet/): 센터 이용권의 남은 횟수와 만료일, 수업 일정을 한곳에서 챙기세요.
+- [한글 플러스](https://taeyang-code.com/apps/hangeul-plus/): macOS 13 이상 · Apple Silicon / Intel
+- [Pages Plus](https://taeyang-code.com/apps/pages-plus/): macOS 14 이상 · Apple Silicon / Intel
+
+## 공식 안내
+- [앱 목록](https://taeyang-code.com/)
+- [사이트맵](https://taeyang-code.com/sitemap.xml)
+
+각 앱의 지원 기기·판매 여부·가격·이용권·개인정보 처리는 해당 앱 소개, 연결된 공식 스토어와 앱별 처리방침을 기준으로 확인하세요. 앱마다 무료·유료 범위가 다릅니다. 문의: taeyang1238@icloud.com

@@ -152,4 +152,6 @@ if __name__ == '__main__':
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(detail_page(app, guide, platforms, actions, resources, nav('/'), footer()))
     sync_android_release_pages()
+    from seo import enhance_site
+    enhance_site()
     print('Built homepage and download catalog: '+str(len(APPS))+' apps')

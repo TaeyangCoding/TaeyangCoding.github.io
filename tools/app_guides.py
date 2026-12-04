@@ -55,6 +55,10 @@ def detail_page(app, guide, platforms, actions, resources, header, footer):
     uses = '\n'.join(f'<div><h3>{e(item["title"])}</h3><p>{e(item["body"])}</p></div>' for item in guide['benefits'])
     featured, *gallery = guide['images']
     photos = '\n'.join(screenshot(image) for image in gallery)
+    faq = ''
+    if guide.get('faq'):
+        answers = ''.join(f'<details><summary>{e(item["question"])}</summary><p>{e(item["answer"])}</p></details>' for item in guide['faq'])
+        faq = '<section class="guide-section" aria-labelledby="faq-title"><h2 id="faq-title">자주 묻는 질문</h2><div>' + answers + '</div></section>'
     back = '/#apps' if 'stores' in app else '/#mac-tools'
     return f'''<!doctype html>
 <html lang="ko">
@@ -90,7 +94,7 @@ def detail_page(app, guide, platforms, actions, resources, header, footer):
   {usage_video(name, guide.get('video'))}<section class="guide-section" aria-labelledby="uses-title">
     <h2 id="uses-title">이럴 때 써 보세요</h2><div class="guide-uses">{uses}</div>
   </section>
-  <div class="guide-end"><a class="guide-back" href="{back}">← 앱 목록</a><div class="guide-resources">{resources}</div></div>
+  {faq}<div class="guide-end"><a class="guide-back" href="{back}">← 앱 목록</a><div class="guide-resources">{resources}</div></div>
 </main>
 {footer}</body></html>
 '''
