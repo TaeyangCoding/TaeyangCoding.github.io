@@ -72,3 +72,17 @@
   .guide-video { grid-template-columns: 1fr; }
   .guide-video video { justify-self: center; }
 }
+
+@media (max-width: 720px) {
+  .guide { overflow-wrap:anywhere; }
+  .guide-opening, .guide-walkthrough, .guide-uses, .guide-video { grid-template-columns:minmax(0,1fr); }
+  .guide-actions { gap:4px 12px; }
+  .guide-actions .store-button { min-height:44px; justify-content:center; }
+  .guide-resources { gap:0 16px; }
+  .guide-resources a { display:inline-flex; align-items:center; min-height:44px; }
+  .guide-section summary { min-height:44px; padding-block:9px; cursor:pointer; }
+}
+@media (max-width: 480px) {
+  .guide-actions .store-button { flex:1 1 auto; }
+  .guide-actions .store-button[download] { flex-basis:100%; }
+}

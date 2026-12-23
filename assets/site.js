@@ -1,5 +1,5 @@
 (() => {
-  const cards = [...document.querySelectorAll('.app-card')];
+  const cards = [...document.querySelectorAll('.app-card, .tool-card')];
   const filters = [...document.querySelectorAll('[data-filter]')];
   const search = document.getElementById('app-search');
   const status = document.getElementById('result-status');
@@ -17,6 +17,7 @@
       card.hidden = !matches;
       count += Number(matches);
     });
+    document.getElementById('mac-tools').hidden = !document.querySelector('.tool-card:not([hidden])');
     document.getElementById('empty-state').hidden = count !== 0;
     status.textContent = `${count}개의 앱`;
   }
@@ -26,4 +27,9 @@
     update();
   }));
   search.addEventListener('input', update);
+  document.querySelector('a[href="#mac-tools"]').addEventListener('click', () => {
+    search.value = '';
+    document.querySelector('[data-filter="all"]').click();
+  });
+  update();
 })();

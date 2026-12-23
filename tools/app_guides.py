@@ -41,6 +41,8 @@ def usage_video(app_name, video):
   '''
 
 
+from updates import info
+
 def detail_page(app, guide, platforms, actions, resources, header, footer):
     name = e(app['name'])
     slug = e(app['slug'])
@@ -60,6 +62,15 @@ def detail_page(app, guide, platforms, actions, resources, header, footer):
         answers = ''.join(f'<details><summary>{e(item["question"])}</summary><p>{e(item["answer"])}</p></details>' for item in guide['faq'])
         faq = '<section class="guide-section" aria-labelledby="faq-title"><h2 id="faq-title">자주 묻는 질문</h2><div>' + answers + '</div></section>'
     back = '/#apps' if 'stores' in app else '/#mac-tools'
+    permissions = ''
+    if slug in {'hangeul-plus', 'pages-plus'}:
+        editor = '한글' if slug == 'hangeul-plus' else 'Pages'
+        permissions = f"""<section class="guide-section" id="permissions" aria-labelledby="permissions-title">
+          <h2 id="permissions-title">권한과 개인정보 안내</h2>
+          <div><h3>문서 접근</h3><p>{editor}에서 선택한 본문을 읽고 결과를 문서에 넣을 때 Mac의 손쉬운 사용 권한을 사용합니다. 시스템 설정의 ‘개인정보 보호 및 보안’에서 이 권한을 변경할 수 있습니다.</p>
+          <h3>선택형 AI 편집</h3><p>OpenAI로 편집을 요청하면 선택한 문장과 요청 내용이 OpenAI에 전송됩니다. 보내기 전에 개인정보나 기밀이 포함되어 있는지 확인하세요.</p>
+          <p>개인 API 키는 Mac 키체인에 저장됩니다. OpenAI API 사용료가 별도로 발생할 수 있습니다.</p></div>
+        </section>"""
     return f'''<!doctype html>
 <html lang="ko">
 <head>
@@ -80,10 +91,12 @@ def detail_page(app, guide, platforms, actions, resources, header, footer):
       <p class="guide-headline">{e(guide['headline'])}</p>
       <p class="guide-intro">{intro}</p>
       <p class="guide-platform">{e(platforms)}</p>
+{info(app) if 'stores' not in app else ''}
       <div class="guide-actions">{actions}<a class="jump" href="#how-to">사용법 읽기 ↓</a></div>
     </div>
     {screenshot(featured, featured=True)}
   </section>
+{permissions}
   <section class="guide-section" id="how-to" aria-labelledby="how-title">
     <h2 id="how-title">처음 사용하는 방법</h2>
     <div class="guide-walkthrough">

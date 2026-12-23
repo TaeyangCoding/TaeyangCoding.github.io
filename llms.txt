@@ -20,6 +20,7 @@
 
 ## 공식 안내
 - [앱 목록](https://taeyang-code.com/)
+- [업데이트 내역](https://taeyang-code.com/updates/)
 - [사이트맵](https://taeyang-code.com/sitemap.xml)
 
 각 앱의 지원 기기·판매 여부·가격·이용권·개인정보 처리는 해당 앱 소개, 연결된 공식 스토어와 앱별 처리방침을 기준으로 확인하세요. 앱마다 무료·유료 범위가 다릅니다. 문의: taeyang1238@icloud.com

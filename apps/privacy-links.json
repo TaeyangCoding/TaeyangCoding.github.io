@@ -2,6 +2,11 @@
   "domain": "https://taeyang-code.com",
   "apps": [
     {
+      "app": "성서일과",
+      "applePrivacy": "https://taeyang-code.com/lectionarywidget/privacy.html",
+      "support": "https://taeyang-code.com/#support"
+    },
+    {
       "app": "말씀시계",
       "applePrivacy": "https://taeyang-code.com/scriptureclock/privacy.html",
       "support": "https://taeyang-code.com/scriptureclock/",
@@ -66,6 +71,16 @@
       "applePrivacy": "https://taeyang-code.com/classpass-wallet/privacy.html",
       "support": "https://taeyang-code.com/classpass-wallet/",
       "androidPrivacy": "https://taeyang-code.com/android/classpass-wallet/privacy.html"
+    }
+  ],
+  "macPermissions": [
+    {
+      "app": "한글 플러스",
+      "url": "https://taeyang-code.com/apps/hangeul-plus/#permissions"
+    },
+    {
+      "app": "Pages Plus",
+      "url": "https://taeyang-code.com/apps/pages-plus/#permissions"
     }
   ]
 }

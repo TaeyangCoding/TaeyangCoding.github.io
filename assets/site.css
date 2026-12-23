@@ -10,3 +10,49 @@ html[data-platform="android"] .app-card .platforms{display:none}
 
 .mac-download-note {margin:.3rem 0 1rem;color:var(--muted);font-size:.9rem}
 .tool-card a.mac-download {padding:.5rem .65rem;border-radius:.55rem;background:#315c2a;color:#fff;font-weight:700}
+
+@media (max-width: 650px) {
+  .header-inner { height:auto; min-height:70px; flex-wrap:wrap; gap:0 12px; }
+  .header-inner nav, .footer-links { flex-wrap:wrap; gap:0 16px; }
+  .brand, .header-inner nav a, .footer-links a { min-height:44px; align-content:center; white-space:nowrap; }
+  .hero, .app-grid, .tool-grid, .support-inner { grid-template-columns:minmax(0,1fr); }
+  .hero-actions { flex-wrap:wrap; gap:4px 16px; }
+  .hero-actions .primary { padding-inline:18px; gap:12px; }
+  .hero-actions .text-link { padding-block:11px; }
+  .section-top h2, .app-card h3, .tool-card h3 { word-break:keep-all; overflow-wrap:anywhere; }
+  .filter { min-height:44px; padding-inline:10px; font-size:13px; }
+  .search input { font-size:16px; }
+  .app-card { padding:18px; }
+  .app-desc, .tool-card p { font-size:14px; overflow-wrap:anywhere; }
+  .platforms, .release-note, .catalog-note { font-size:12px; }
+  .store-links .store-button {
+    flex:1 1 116px; justify-content:center; min-height:44px;
+    gap:5px; padding-inline:8px; font-size:13px; text-align:center;
+  }
+  .support-links { gap:0 14px; margin-top:14px; padding-top:6px; font-size:13px; }
+  .support-links a, .tool-actions a { display:inline-flex; align-items:center; min-height:44px; }
+  .tool-card a.card-detail { white-space:normal; font-size:inherit; text-decoration:none; }
+  .tool-card .tool-actions a { margin:0; font-size:13px; }
+  .tool-card a.mac-download { justify-content:center; text-decoration:none; }
+  .mac-download-note a { color:var(--green); text-decoration:underline; text-underline-offset:3px; }
+  .detail, .support { overflow-wrap:anywhere; }
+}
+@media (max-width: 480px) {
+  .filters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .tool-card:has(.tool-actions) { display:grid; grid-template-columns:auto minmax(0,1fr); padding:18px; }
+  .tool-actions { grid-column:1/-1; gap:4px 14px; }
+  .tool-actions .mac-download { flex:1 1 auto; }
+}
+
+.release-info, .updates time { font-size:.9rem; color:var(--muted); }
+.updates-link, .tool-card .updates-link { position:relative; z-index:2; color:var(--green); text-decoration:underline; text-underline-offset:3px; }
+.updates { max-width:820px; padding-block:3rem; word-break:keep-all; overflow-wrap:anywhere; }
+.updates h1 { margin:1.25rem 0 .5rem; letter-spacing:-.04em; }
+.updates section { padding-block:1.5rem; margin-top:1.5rem; border-top:1px solid var(--line); display:grid; grid-template-columns:1fr 2fr; gap:1rem; }
+.updates h2 { font-size:1.15rem; margin:0; }
+.updates a:hover { text-decoration:underline; }
+.updates ul { padding:0; margin:0; list-style:none; }
+.updates time { display:inline-block; margin-inline-start:.5rem; }
+.updates li + li { margin-top:1.25rem; }
+.updates p { margin:.35rem 0 0; }
+@media(max-width:650px){.updates section{grid-template-columns:1fr}.updates-link{display:inline-flex;align-items:center;min-height:44px}}
